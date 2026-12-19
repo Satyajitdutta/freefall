@@ -1,3 +1,5 @@
+> **Pithonix fork.** This is Satyajit V Dutta's fork of [Freefall](https://github.com/walidboulanouar/freefall) by Walid Boulanouar (MIT), with the fixes from Outskill's [freefall_mac](https://github.com/toolod-glitch/freefall_mac) (MIT) applied on top of the latest Freefall: NVIDIA as a provider (free key from build.nvidia.com, default model `nvidia/nemotron-3.5-super-vl-120b-a12b`), called-out moves pressed exactly once, clicks on busy pages, steadier live voice, motion frames and faster first replies. Full credit to both projects.
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/freefall-logo-dark.png">
